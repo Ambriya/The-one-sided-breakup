@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Emu</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ece9e6, #ffffff);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Floating Animation */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .background-blobs {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            filter: blur(80px);
+            opacity: 0.5;
+        }
+
+        .blob {
+            position: absolute;
+            background: #d4a5a5;
+            border-radius: 50%;
+            animation: float 10s infinite ease-in-out;
+        }
+
+        .container {
+            max-width: 600px;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            animation: float 6s infinite ease-in-out;
+            margin: 20px;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        h2 {
+            color: #8e7d7d;
+            font-weight: 300;
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+            white-space: pre-line; /* Keeps your formatting */
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-style: italic;
+            color: #999;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="background-blobs">
+        <div class="blob" style="width: 300px; height: 300px; top: 10%; left: 10%;"></div>
+        <div class="blob" style="width: 200px; height: 200px; bottom: 20%; right: 10%; background: #a5b1d4;"></div>
+    </div>
+
+    <div class="container">
+        <h2>A Message for Emu</h2>
+        
+        <p>
+            Emu, let me just say this once again, whatever happened on 31st the call logs, chats, snaps, it was you who should have talked out but you didn't that why I kept asking you again and again, until you saw me as toxic, I never asked your phone, never asked you where you gone, but this time everything was in front. Uske baad I started finding truth, I kept overthinking, I kept asking nisha, I saw everything against me, I ended up calling that vikas which I know I did very wrong but I really I had no option left because you never talked, I was never toxic, I trusted you, loved you, cared for you always. All I wanted was you to talk to me and when we started clearing the things out, you choose to leave, emu, I don't know why this, have you ever thought about me when you made this choice, because as far as I know you, you did and you don't want to leave either but I understand, I was being too much recently, I know you have to complete college, neet everything I always supported you for that I never told you ki don't do.
+
+            Even after clearing everything out, how can you just go, go away from me? 
+            I know we gonna be again together stronger but that time, I want you to choose me, I will change my self, I will grow and become the person you always wanted me to be. You guided me always on everything, thank you for that love. 
+
+            Whatever happened, we both needed to solve it together without including any third person like we both did. Sorry for everything.
+        </p>
+
+        <div class="footer">— Always thinking of you</div>
+    </div>
+
+</body>
+</html>
